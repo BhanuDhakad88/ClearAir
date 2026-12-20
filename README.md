@@ -100,16 +100,24 @@ ClearAir/
 |
 |-- backend/
 |   |-- app.py
+|   |-- tests/
+|       |-- test_app.py
 |
 |-- frontend/
 |   |-- index.html
 |   |-- style.css
 |   |-- script.js
 |
+|-- .github/
+|   |-- workflows/
+|       |-- tests.yml
+|
 |-- template.yaml
 |-- event.json
 |-- .gitignore
 |-- README.md
+|-- CONTRIBUTING.md
+|-- LICENSE
 ```
 
 ## Run Locally
@@ -202,8 +210,18 @@ GitHub: https://github.com/BhanuDhakad88
 
 ## License
 
-Currently developed for educational and hackathon purposes.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
 
 ClearAir – Know Your Air. Plan Your Practice. 🌿
+
+## Automated Tests
+
+ClearAir includes automated backend tests using Python's built-in `unittest` framework.
+
+Run the tests locally:
+
+```bash
+python -m unittest discover -s backend/tests -v
+```
