@@ -1,0 +1,20 @@
+﻿AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+
+Description: ClearAir - Smart Winter Practice Planner
+
+Resources:
+  ClearAirFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: backend/
+      Handler: app.lambda_handler
+      Runtime: python3.13
+      Timeout: 30
+      MemorySize: 256
+      Events:
+        AirQualityApi:
+          Type: Api
+          Properties:
+            Path: /air-quality
+            Method: get

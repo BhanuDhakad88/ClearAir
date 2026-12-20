@@ -1,0 +1,367 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #071512;
+    --card: #10231e;
+    --green: #65e6a5;
+    --text: #f1fff8;
+    --muted: #9bb4a8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #1b352c;
+}
+
+.logo {
+    font-family: 'Outfit', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--green);
+}
+
+.tagline {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.container {
+    width: 84%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 15px 55px;
+}
+
+.eyebrow {
+    color: var(--green);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(38px, 6vw, 68px);
+    line-height: 1.1;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.subtitle {
+    color: var(--muted);
+    margin: 20px auto 30px;
+    line-height: 1.7;
+    max-width: 500px;
+}
+
+.search-box {
+    display: flex;
+    max-width: 520px;
+    margin: auto;
+    padding: 7px;
+    background: #10231e;
+    border: 1px solid #29483a;
+    border-radius: 12px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 15px;
+}
+
+.search-box button {
+    border: none;
+    border-radius: 8px;
+    padding: 13px 20px;
+    background: var(--green);
+    color: #071512;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.search-box button:hover {
+    background: #a0f5c5;
+    transform: translateY(-2px);
+}
+
+.status {
+    text-align: center;
+    min-height: 25px;
+    color: var(--muted);
+    margin-bottom: 10px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.aqi-card, .pollutant-card, .info-card {
+    background: var(--card);
+    border: 1px solid #254338;
+    border-radius: 18px;
+    padding: 30px;
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.aqi-card h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 29px;
+    margin-top: 30px;
+}
+
+.aqi-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.aqi-number {
+    font-family: 'Outfit', sans-serif;
+    font-size: 78px;
+    line-height: 1;
+    font-weight: 800;
+    color: var(--green);
+}
+
+.aqi-category {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.aqi-description {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.recommendation {
+    padding: 17px;
+    border-radius: 10px;
+    background: #1a382b;
+    color: #a7f5c7;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.pollutants {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pollutant-card {
+    flex: 1;
+}
+
+.pollutant-card span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.pollutant-card h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 42px;
+    margin-top: 12px;
+    color: var(--green);
+}
+
+.pollutant-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.info-section {
+    padding: 85px 0 60px;
+}
+
+.info-section h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.info-card span {
+    font-size: 30px;
+}
+
+.info-card h3 {
+    margin: 17px 0 10px;
+}
+
+.info-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 10px;
+    border-top: 1px solid #1b352c;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 2;
+}
+
+footer small {
+    color: #789387;
+}
+
+@media (max-width: 750px) {
+    .container {
+        width: 90%;
+    }
+
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .tagline {
+        font-size: 10px;
+    }
+
+    .hero {
+        padding-top: 60px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .pollutants {
+        flex-direction: row;
+    }
+
+    .pollutant-card {
+        padding: 20px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aqi-number {
+        font-size: 65px;
+    }
+}
+
+@media (max-width: 420px) {
+    .search-box {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .pollutants {
+        flex-direction: column;
+    }
+
+    .card-heading {
+        font-size: 9px;
+    }
+}
+/* Smart Practice Recommendation */
+.practice-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin: 30px 0;
+}
+
+.practice-card,
+.forecast-card {
+    background: #172b25;
+    border: 1px solid #315044;
+    border-radius: 18px;
+    padding: 25px;
+}
+
+.practice-card h2,
+.forecast-card h2 {
+    margin-bottom: 20px;
+}
+
+.eyebrow {
+    color: #65e6a5;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+#bestPracticeTime {
+    color: #65e6a5;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+#bestPracticeDetails {
+    color: #c5d5cd;
+    line-height: 1.6;
+}
+
+.forecast-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #315044;
+    color: #dce9e2;
+}
+
+.forecast-item:last-child {
+    border-bottom: none;
+}
+
+@media (max-width: 700px) {
+    .practice-section {
+        grid-template-columns: 1fr;
+    }
+}

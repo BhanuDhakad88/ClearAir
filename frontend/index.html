@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearAir | Smart Winter Practice Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">🌿 ClearAir</div>
+        <span class="tagline">Breathe Better. Practice Smarter.</span>
+    </header>
+
+    <main class="container">
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <p class="eyebrow">SMART WINTER PRACTICE PLANNER</p>
+
+            <h1>Know Your Air.<br><span>Plan Your Practice.</span></h1>
+
+            <p class="subtitle">
+                Check air quality before heading outdoors.
+                Make smarter decisions for your health.
+            </p>
+
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Enter your city (e.g. Bhopal)" value="Bhopal">
+
+                <button id="searchBtn" onclick="getAirQuality()">
+                    Check AQI →
+                </button>
+            </div>
+        </section>
+
+        <p id="statusMessage" class="status"></p>
+
+        <!-- LIVE AQI DASHBOARD -->
+        <section class="dashboard" id="dashboard">
+
+            <div class="aqi-card">
+
+                <div class="card-heading">
+                    <span>YOUR CITY</span>
+                    <span>🌍 LIVE AIR QUALITY</span>
+                </div>
+
+                <h2 id="cityName">Bhopal, India</h2>
+
+                <div class="aqi-content">
+
+                    <div class="aqi-number" id="aqiValue">--</div>
+
+                    <div>
+                        <div class="aqi-category" id="aqiCategory">
+                            Loading...
+                        </div>
+
+                        <p class="aqi-description" id="aqiDescription">
+                            Fetching air quality data
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="recommendation" id="recommendation">
+                    Checking outdoor practice conditions...
+                </div>
+
+            </div>
+
+            <!-- POLLUTANTS -->
+            <div class="pollutants">
+
+                <div class="pollutant-card">
+                    <span>PM2.5</span>
+                    <h2 id="pm25">--</h2>
+                    <p>µg/m³</p>
+                </div>
+
+                <div class="pollutant-card">
+                    <span>PM10</span>
+                    <h2 id="pm10">--</h2>
+                    <p>µg/m³</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- WHY CLEARAIR -->
+        <section class="info-section">
+
+            <h2>Why ClearAir?</h2>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <span>📊</span>
+                    <h3>Real-time Data</h3>
+                    <p>
+                        Access current air quality information for your city.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <span>🏃</span>
+                    <h3>Smarter Practice</h3>
+                    <p>
+                        Understand air conditions before outdoor activities.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <span>💚</span>
+                    <h3>Health Awareness</h3>
+                    <p>
+                        Make informed decisions about outdoor exposure.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SMART PRACTICE RECOMMENDATION -->
+        <section class="practice-section">
+
+            <!-- BEST TIME CARD -->
+            <div class="practice-card">
+
+                <p class="eyebrow">SMART RECOMMENDATION</p>
+
+                <h2>⏰ Best Time to Practice</h2>
+
+                <h3 id="bestPracticeTime">Checking...</h3>
+
+                <p id="bestPracticeDetails">
+                    Finding the best upcoming practice time based on air quality.
+                </p>
+
+            </div>
+
+            <!-- HOURLY FORECAST CARD -->
+            <div class="forecast-card">
+
+                <p class="eyebrow">AIR QUALITY FORECAST</p>
+
+                <h2>Next 12 Hours Forecast</h2>
+
+                <div id="forecastList">
+                    <p>Loading hourly forecast...</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+
+            <p>Data Source: Open-Meteo Air Quality API</p>
+
+            <p id="updatedAt">Last updated: --</p>
+
+            <p>ClearAir © 2026 | Built for Winter Hacks 2026</p>
+
+            <small>
+                Air quality information is indicative and not medical advice.
+            </small>
+
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
